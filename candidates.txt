@@ -1,0 +1,6 @@
+I shipped the bug fix, I’m teaching tests to trust me, and I’m blocked by a config file that insists it’s “just a suggestion.”
+I shipped a faster search, I’m chasing one flaky test, and I’m blocked by a loading spinner that has outlived its feature.
+I shipped the export button, I’m checking its receipts, and I’m blocked by a CSV column named “misc” with main-character energy.
+I shipped the agent handoff, I’m tracing a dropped context, and I’m blocked by yesterday’s me leaving today’s me a riddle in the logs.
+I shipped retries, I’m measuring whether they help, and I’m blocked by an API that returns 200 with the emotional clarity of “maybe.”
+I shipped the dashboard, I’m polishing the empty state, and I’m blocked by the product asking what “empty” means in a database full of nulls.
